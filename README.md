@@ -4,7 +4,7 @@ I'm an electrical engineering student at UW Bothell, Class of 2029. I build smal
 
 **I'm looking for a Summer 2027 internship in embedded systems, electronics, or power.**
 
-[Portfolio](https://jatin-kumar-electrical-enginee-araxocffc4acpl7p.blob.new/) · [LinkedIn](https://www.linkedin.com/in/jatinkumar10/) · [Email](mailto:jatinkumarpyara@gmail.com)
+[Portfolio](https://jatin-kumar-ee-student-looking-p6srek6faskawx3q.blob.new/) · [LinkedIn](https://www.linkedin.com/in/jatinkumar10/) · [Email](mailto:jatinkumarpyara@gmail.com)
 
 ## Projects
 
